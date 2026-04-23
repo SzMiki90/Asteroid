@@ -3,6 +3,7 @@ from constants import SCREEN_WIDTH, SCREEN_HEIGHT
 from logger import log_state
 from player import Player
 from asteroidfield import AsteroidField
+from asteroid import Asteroid
 
 
 def main():
@@ -22,9 +23,9 @@ def main():
     asteroids = pygame.sprite.Group()
 
     Asteroid.containers = (asteroids, updatable, drawable)
-    AsteroidField.containers = (updatable)
+    AsteroidField.containers = (updatable,)
 
-    asteroidfield = AsteroidField
+    asteroid_field = AsteroidField()
 
     while True:
         log_state()
